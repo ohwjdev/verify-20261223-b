@@ -5,6 +5,64 @@
 		"version": "2.0-2025-03-09"
 	},
 	"detected": "2026-12-23",
+	"instruments": [
+		{
+			"id": "i1",
+			"name": "Violin",
+			"abbr": "",
+			"grand": false,
+			"parts": [
+				{
+					"name": "1"
+				},
+				{
+					"name": "2"
+				}
+			],
+			"staves": [
+				{
+					"id": "i1-2",
+					"parts": [
+						0
+					]
+				},
+				{
+					"id": "i1-3",
+					"parts": [
+						1
+					]
+				}
+			]
+		},
+		{
+			"id": "i2",
+			"name": "Viola",
+			"abbr": "",
+			"grand": false,
+			"parts": [],
+			"staves": [
+				{
+					"id": "i2-1",
+					"parts": []
+				}
+			]
+		},
+		{
+			"id": "i3",
+			"name": "Violoncello",
+			"abbr": "",
+			"grand": false,
+			"parts": [],
+			"staves": [
+				{
+					"id": "i3-1",
+					"parts": []
+				}
+			]
+		}
+	],
+	"groups": [],
+	"instrumentsFixed": true,
 	"pages": [
 		{
 			"image": "../img/01.png",
@@ -189,73 +247,93 @@
 					"ulx": 199,
 					"uly": 261,
 					"lrx": 1282,
-					"lry": 295
+					"lry": 295,
+					"staff": "i1-2"
 				},
 				{
 					"ulx": 199,
 					"uly": 328,
 					"lrx": 1282,
-					"lry": 363
+					"lry": 363,
+					"staff": "i1-3"
 				},
 				{
 					"ulx": 199,
 					"uly": 401,
 					"lrx": 1282,
-					"lry": 435
+					"lry": 435,
+					"staff": "i2-1"
 				},
 				{
 					"ulx": 205,
 					"uly": 488,
 					"lrx": 1305,
-					"lry": 522
+					"lry": 522,
+					"staff": "i3-1"
 				},
 				{
 					"ulx": 102,
 					"uly": 607,
 					"lrx": 1282,
-					"lry": 640
+					"lry": 640,
+					"staff": "i1-2",
+					"byPlace": true
 				},
 				{
 					"ulx": 447,
 					"uly": 674,
 					"lrx": 975,
-					"lry": 707
+					"lry": 707,
+					"staff": "i1-3",
+					"byPlace": true
 				},
 				{
 					"ulx": 102,
 					"uly": 741,
 					"lrx": 1282,
-					"lry": 774
+					"lry": 774,
+					"staff": "i2-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 102,
 					"uly": 808,
 					"lrx": 1304,
-					"lry": 841
+					"lry": 841,
+					"staff": "i3-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 101,
 					"uly": 926,
 					"lrx": 1306,
-					"lry": 960
+					"lry": 960,
+					"staff": "i1-2",
+					"byPlace": true
 				},
 				{
 					"ulx": 101,
 					"uly": 993,
 					"lrx": 1307,
-					"lry": 1026
+					"lry": 1026,
+					"staff": "i1-3",
+					"byPlace": true
 				},
 				{
 					"ulx": 100,
 					"uly": 1060,
 					"lrx": 1306,
-					"lry": 1093
+					"lry": 1093,
+					"staff": "i2-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 101,
 					"uly": 1128,
 					"lrx": 1304,
-					"lry": 1162
+					"lry": 1162,
+					"staff": "i3-1",
+					"byPlace": true
 				}
 			],
 			"grandstaves": []
@@ -347,49 +425,61 @@
 					"ulx": 197,
 					"uly": 282,
 					"lrx": 1306,
-					"lry": 315
+					"lry": 315,
+					"staff": "i1-2"
 				},
 				{
 					"ulx": 199,
 					"uly": 367,
 					"lrx": 1282,
-					"lry": 401
+					"lry": 401,
+					"staff": "i1-3"
 				},
 				{
 					"ulx": 199,
 					"uly": 451,
 					"lrx": 1282,
-					"lry": 485
+					"lry": 485,
+					"staff": "i2-1"
 				},
 				{
 					"ulx": 199,
 					"uly": 536,
 					"lrx": 1282,
-					"lry": 569
+					"lry": 569,
+					"staff": "i3-1"
 				},
 				{
 					"ulx": 100,
 					"uly": 700,
 					"lrx": 1306,
-					"lry": 733
+					"lry": 733,
+					"staff": "i1-2",
+					"byPlace": true
 				},
 				{
 					"ulx": 100,
 					"uly": 785,
 					"lrx": 1307,
-					"lry": 818
+					"lry": 818,
+					"staff": "i1-3",
+					"byPlace": true
 				},
 				{
 					"ulx": 102,
 					"uly": 870,
 					"lrx": 1282,
-					"lry": 901
+					"lry": 901,
+					"staff": "i2-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 102,
 					"uly": 954,
 					"lrx": 1282,
-					"lry": 985
+					"lry": 985,
+					"staff": "i3-1",
+					"byPlace": true
 				}
 			],
 			"grandstaves": []
